@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SubFlow Studio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="auth"></div>
+    <div id="workspace" hidden>
+      <header class="mast">
+        <a class="brand" href="#" aria-label="SubFlow home">
+          <span class="mark">S</span>
+          <span>SubFlow <small>STUDIO</small></span>
+        </a>
+        <div class="identity">
+          <span id="who"></span>
+          <button class="ghost" id="logout">Sign out</button>
+        </div>
+      </header>
+      <nav id="nav" aria-label="Workspace navigation"></nav>
+      <main>
+        <div class="pagehead">
+          <div>
+            <div class="eyebrow">WORKSPACE / <span id="crumb">Dashboard</span></div>
+            <h1 id="heading">Dashboard</h1>
+          </div>
+          <span class="live"><i></i> Local demo</span>
+        </div>
+        <div id="notice" role="status" aria-live="polite"></div>
+        <section id="content"></section>
+      </main>
+    </div>
+    <script src="demo-seed.js"></script>
+    <script src="live-demo.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

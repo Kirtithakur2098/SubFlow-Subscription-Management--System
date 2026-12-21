@@ -1,0 +1,335 @@
+{
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic",
+      "price": 199,
+      "cycle": "monthly",
+      "features": [
+        "Personal dashboard",
+        "Basic reports"
+      ],
+      "trial": 0
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "price": 499,
+      "cycle": "monthly",
+      "features": [
+        "Advanced reports",
+        "Priority support",
+        "Analytics"
+      ],
+      "trial": 7
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "price": 999,
+      "cycle": "monthly",
+      "features": [
+        "Team access",
+        "Export reports",
+        "Priority support"
+      ],
+      "trial": 0
+    },
+    {
+      "id": "d8e63090-3186-4682-8426-f0a3aa1543e6",
+      "name": "pro",
+      "price": 5000,
+      "cycle": "monthly",
+      "trial": 7,
+      "features": []
+    },
+    {
+      "id": "6081a03e-01f0-4cfc-948a-a579c65b9a17",
+      "name": "business",
+      "price": 50000,
+      "cycle": "monthly",
+      "trial": 14,
+      "features": []
+    }
+  ],
+  "customers": [
+    {
+      "id": "c1",
+      "name": "Aarav Sharma",
+      "email": "aarav@example.com"
+    },
+    {
+      "id": "c2",
+      "name": "Simran Kaur",
+      "email": "simran@example.com"
+    },
+    {
+      "id": "c3",
+      "name": "Rohan Verma",
+      "email": "rohan@example.com"
+    },
+    {
+      "id": "83b7d7f9-8289-44b4-a9cf-9e2e71851f3e",
+      "name": "kirti123",
+      "email": "kirti123@gmail.com"
+    },
+    {
+      "id": "cfbe7108-81e2-480e-a970-fad45484cf6d",
+      "name": "Sneha",
+      "email": "sneha77@gmail.com"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "s0",
+      "customerId": "c1",
+      "planId": "basic",
+      "status": "past_due",
+      "start": "2026-12-15",
+      "end": "2027-01-15",
+      "cycleStart": "2026-12-15",
+      "trialUsed": false,
+      "retries": 0,
+      "failedInvoice": "3db6ef04-0f5f-458c-b7dc-f7c4ca2ea196",
+      "retryDate": "2026-12-21"
+    },
+    {
+      "id": "s1",
+      "customerId": "c2",
+      "planId": "pro",
+      "status": "past_due",
+      "start": "2026-12-12",
+      "end": "2027-01-12",
+      "cycleStart": "2026-12-12",
+      "trialUsed": false,
+      "retries": 0,
+      "failedInvoice": "968f658d-752d-4698-88e1-e70b54c71fa8",
+      "retryDate": "2026-12-21"
+    },
+    {
+      "id": "s2",
+      "customerId": "c3",
+      "planId": "pro",
+      "status": "active",
+      "start": "2026-12-09",
+      "end": "2027-01-20",
+      "cycleStart": "2026-12-20",
+      "trialUsed": false,
+      "retries": 0
+    },
+    {
+      "id": "ca512838-c27c-48b4-846c-6c85018a18f9",
+      "customerId": "cfbe7108-81e2-480e-a970-fad45484cf6d",
+      "planId": "business",
+      "status": "cancelled",
+      "start": "2026-12-20",
+      "cycleStart": "2026-12-20",
+      "end": "2026-12-27",
+      "trialUsed": true,
+      "taxRate": 5,
+      "retries": 0,
+      "reason": "Not specified"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "73a1d6c9-71cc-4b62-8cc1-5ecdaad43015",
+      "number": "INV-0001",
+      "customerId": "c1",
+      "subscriptionId": "s0",
+      "planName": "Basic",
+      "date": "2026-12-15",
+      "subtotal": 199,
+      "tax": 0,
+      "total": 199,
+      "status": "paid",
+      "description": "Initial demo subscription"
+    },
+    {
+      "id": "9b6d4000-97ca-4063-95d0-1e998a684818",
+      "number": "INV-0002",
+      "customerId": "c2",
+      "subscriptionId": "s1",
+      "planName": "Pro",
+      "date": "2026-12-12",
+      "subtotal": 499,
+      "tax": 0,
+      "total": 499,
+      "status": "paid",
+      "description": "Initial demo subscription"
+    },
+    {
+      "id": "eb42f6de-0b08-4c1d-a2e7-b47280cdc9ad",
+      "number": "INV-0003",
+      "customerId": "c3",
+      "subscriptionId": "s2",
+      "planName": "Business",
+      "date": "2026-12-09",
+      "subtotal": 999,
+      "tax": 0,
+      "total": 999,
+      "status": "paid",
+      "description": "Initial demo subscription"
+    },
+    {
+      "id": "71a32f42-1c0a-4a30-85b1-f6cebf1a9edd",
+      "number": "INV-0004",
+      "customerId": "c3",
+      "subscriptionId": "s2",
+      "planName": "Pro",
+      "date": "2026-12-20",
+      "subtotal": -322.58,
+      "tax": 0,
+      "total": -322.58,
+      "status": "paid",
+      "description": "Prorated credit (demo credit note)"
+    },
+    {
+      "id": "3db6ef04-0f5f-458c-b7dc-f7c4ca2ea196",
+      "number": "INV-0005",
+      "customerId": "c1",
+      "subscriptionId": "s0",
+      "planName": "Basic",
+      "date": "2026-12-20",
+      "subtotal": 199,
+      "tax": 0,
+      "total": 199,
+      "status": "failed",
+      "description": "Manual demo renewal"
+    },
+    {
+      "id": "968f658d-752d-4698-88e1-e70b54c71fa8",
+      "number": "INV-0006",
+      "customerId": "c2",
+      "subscriptionId": "s1",
+      "planName": "Pro",
+      "date": "2026-12-20",
+      "subtotal": 499,
+      "tax": 0,
+      "total": 499,
+      "status": "failed",
+      "description": "Manual demo renewal"
+    },
+    {
+      "id": "d0f54f0b-6061-4d67-b445-28b7a08446d7",
+      "number": "INV-0007",
+      "customerId": "c3",
+      "subscriptionId": "s2",
+      "planName": "Pro",
+      "date": "2026-12-20",
+      "subtotal": 499,
+      "tax": 0,
+      "total": 499,
+      "status": "paid",
+      "description": "Manual demo renewal"
+    },
+    {
+      "id": "f450fe3a-89b6-49c8-90c8-fe6e859b0746",
+      "number": "INV-0008",
+      "customerId": "c3",
+      "subscriptionId": "s2",
+      "planName": "Pro",
+      "date": "2026-12-20",
+      "subtotal": 499,
+      "tax": 0,
+      "total": 499,
+      "status": "paid",
+      "description": "Manual demo renewal"
+    },
+    {
+      "id": "78669cdd-8b9d-41d7-b561-f9ad2a034b35",
+      "number": "INV-0009",
+      "customerId": "c3",
+      "subscriptionId": "s2",
+      "planName": "Pro",
+      "date": "2026-12-20",
+      "subtotal": 499,
+      "tax": 0,
+      "total": 499,
+      "status": "paid",
+      "description": "Manual demo renewal"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "percent": 10
+    }
+  ],
+  "events": [
+    {
+      "id": "79f5d1c0-461c-471e-b951-b00d4491f3ff",
+      "type": "Renewed",
+      "subscriptionId": "s2",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2e6a67c8-6796-4ea2-9ddd-113ce9e1bc0e",
+      "type": "Cancelled",
+      "subscriptionId": "ca512838-c27c-48b4-846c-6c85018a18f9",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "c3152d0d-e446-4b68-bd87-694000b9a1dd",
+      "type": "Plan changed",
+      "subscriptionId": "ca512838-c27c-48b4-846c-6c85018a18f9",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "6a3ec79d-4017-4e2e-b51f-847dd568e5c3",
+      "type": "Renewed",
+      "subscriptionId": "s2",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "c753d870-f4ef-42c3-b0fa-b1222a401afd",
+      "type": "Renewed",
+      "subscriptionId": "s2",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "3c0dc849-3ce1-4169-8f45-f20144b0b79b",
+      "type": "Payment failed",
+      "subscriptionId": "s1",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "c3cb5946-31a5-402e-bd89-a1769e99f999",
+      "type": "Payment failed",
+      "subscriptionId": "s0",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "ad37f6d5-6776-4e23-ac63-7cc777ff09f9",
+      "type": "Trial started",
+      "subscriptionId": "ca512838-c27c-48b4-846c-6c85018a18f9",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "793cf3ca-7dd7-4f20-b9cf-5cc4880c7210",
+      "type": "Plan changed",
+      "subscriptionId": "s2",
+      "date": "2026-12-20"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "6be2ae28-96c3-4e64-9a32-099de4fa7ff2",
+      "name": "Workspace Admin",
+      "email": "admin@subflow.local",
+      "role": "admin",
+      "customerId": null,
+      "salt": "65abb9ca6a7a0b14090163a7fbe281b8",
+      "passwordHash": "194f894646ca4233fce98233c28fb08b1e75f421e67e27cf29efc7b52e902f4c6801e625d3ff95cf035e69d9912bad7777443fdd9cf9f64bc0a9f80fa7c1e502"
+    },
+    {
+      "id": "63213945-8eb3-425d-9f65-562f7d74b765",
+      "name": "kirti123",
+      "email": "kirti123@gmail.com",
+      "role": "customer",
+      "customerId": "83b7d7f9-8289-44b4-a9cf-9e2e71851f3e",
+      "salt": "e512fd2f8adc00769e7bc59ccdc791a6",
+      "passwordHash": "25b3d4eaae697684993a51116657b1f9068f5b2b327bbaf37f7ebb3356f4f8c38e154efb23637b63d371751daa0b0fbdce07fe729a4cfed7b98c52a1a17a9f39"
+    }
+  ]
+}
